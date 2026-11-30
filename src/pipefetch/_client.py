@@ -42,7 +42,7 @@ class AuthenticationError(PipefetchError):
 
 
 class InsufficientCreditsError(PipefetchError):
-    """402: the account has fewer credits than the request costs."""
+    """402: the account has fewer credits than the request costs, or (code ``"free_requests_used"``) an account that has not bought credits has used its free requests."""
 
 
 class NotFoundError(PipefetchError):

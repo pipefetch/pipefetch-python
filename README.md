@@ -110,7 +110,7 @@ charged. The common ones have their own classes:
 | `NotFoundError` | 404 | There is nothing to return: no such video, no captions, no results, comments turned off, a website that is unreachable or shows no contacts, no such Instagram account |
 | `InvalidRequestError` | 400 | A parameter is missing, unknown or not allowed |
 | `AuthenticationError` | 401 | The API key is missing or not valid |
-| `InsufficientCreditsError` | 402 | The account has fewer credits than the request costs |
+| `InsufficientCreditsError` | 402 | The account has fewer credits than the request costs, or (code `free_requests_used`) an account that has not bought credits has used its free requests |
 | `RateLimitError` | 429 | More than 120 requests in a minute, or too many requests today that found nothing |
 
 ```python

@@ -15,7 +15,7 @@ pip install pipefetch
 ## Quick start
 
 Create an API key at [pipefetch.com/dashboard](https://pipefetch.com/dashboard). A new account has
-100 free credits and needs no card.
+free credits to try it and needs no card.
 
 ```python
 import os
